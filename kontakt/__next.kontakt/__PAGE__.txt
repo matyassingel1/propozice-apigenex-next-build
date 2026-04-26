@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[92281,["/propozice-apigenex-next-build/_next/static/chunks/0ck-6hqs_8pmd.js","/propozice-apigenex-next-build/_next/static/chunks/0wofy0x5cg~n0.js"],"ClientPageRoot"]
+3:I[65541,["/propozice-apigenex-next-build/_next/static/chunks/0ck-6hqs_8pmd.js","/propozice-apigenex-next-build/_next/static/chunks/0wofy0x5cg~n0.js","/propozice-apigenex-next-build/_next/static/chunks/10da.ea9_odqz.js","/propozice-apigenex-next-build/_next/static/chunks/0-1igbdo9uck~.js"],"default"]
+6:I[44320,["/propozice-apigenex-next-build/_next/static/chunks/0ck-6hqs_8pmd.js","/propozice-apigenex-next-build/_next/static/chunks/0wofy0x5cg~n0.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-apigenex-next-build/_next/static/chunks/10da.ea9_odqz.js","async":true}],["$","script","script-1",{"src":"/propozice-apigenex-next-build/_next/static/chunks/0-1igbdo9uck~.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZsVPWyYxFg1PCDkfTnvwN"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
